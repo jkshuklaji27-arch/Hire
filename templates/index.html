@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hire – Find your next role</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="#/" class="logo">Hire<span>.</span></a>
+      <nav id="nav" class="nav"></nav>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <section class="footer-brand">
+        <a href="#/" class="logo">Hire<span>.</span></a>
+        <p>Find your next role and connect with companies hiring now.</p>
+        <p class="footer-demo-note">Hire · Django-powered demo</p>
+      </section>
+
+      <section class="footer-companies" aria-labelledby="footer-companies-title">
+        <h2 id="footer-companies-title">Companies hiring</h2>
+        <p class="footer-caption">Demo wordmarks and sample locations</p>
+        <ul class="footer-company-list">
+          <li>
+            <span class="company-mark">NT</span>
+            <span><b>Nova Tech</b><small>Demo location · Bengaluru, Karnataka</small></span>
+          </li>
+          <li>
+            <span class="company-mark">CN</span>
+            <span><b>CloudNest</b><small>Demo location · Hyderabad, Telangana</small></span>
+          </li>
+          <li>
+            <span class="company-mark">PS</span>
+            <span><b>Pixel Studio</b><small>Demo location · Mumbai, Maharashtra</small></span>
+          </li>
+          <li>
+            <span class="company-mark">GL</span>
+            <span><b>GrowthLoop</b><small>Demo location · Pune, Maharashtra</small></span>
+          </li>
+          <li>
+            <span class="company-mark">FW</span>
+            <span><b>Finwise</b><small>Demo location · New Delhi, India</small></span>
+          </li>
+        </ul>
+        <p class="footer-caption">These are sample locations, not real office addresses or official logos.</p>
+      </section>
+
+      <nav class="footer-links" aria-label="Footer links">
+        <h2>Explore</h2>
+        <a href="#/jobs">Find jobs</a>
+        <a href="{% url 'about' %}">About Hire</a>
+        <a href="#/register">Create account</a>
+        <a href="#/login">Log in</a>
+      </nav>
+
+      <section class="footer-info">
+        <h2>Important details</h2>
+        <p>Hire is a demonstration recruiting platform powered by a Django backend.</p>
+        <p>Accounts, jobs, applications and resumes are stored by the server. Interview emails require SMTP configuration.</p>
+      </section>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Hire · Demo build</span>
+      <span>Company names and locations shown for demonstration only.</span>
+    </div>
+  </footer>
+
+  <div id="toasts"></div>
+  <div id="modal" class="modal hidden"></div>
+
+  <script src="{% static 'js/app.js' %}"></script>
+</body>
+</html>
